@@ -5,21 +5,26 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * Usernames
  * Passwords (hashed, so also a salt)
  * E-mail addresses
- * User lat
- * User lng
-* Duif
+ * User {lat,lng}
+* <a name="duif"></a>Duif
  * Duif id
  * Name (user defined)
  * Speed (possible dependent of level)
  * Level (optional, see training)
- * State (In flight, at home, at [other user](#DuifState))
-* Flight
+ * State (In flight, at home, at [destination](#DuifState))
+ * Home {lat,lng}
+* <a name="flight"></a>Flight
  * Flight id
- * Begin lat
- * Begin lng
- * End lat
- * End lng
+ * Begin {lat,lng}
+ * End {lat,lng}
  * Duif id (FK)
  * Start time
 
 ##<a name="DuifState"></a>Duif state
+The duif's are in one of three states. These are:
+_Flight_
+The duif is in flight. The flight is saved in the [flight table](#flight).
+_At home_
+The duif is at the home location stored in the [duif](#duif) table.
+_At destination_
+The duif is at the destination of its last flight. The last record in the [flight](#flight) table with a link to the corresponding duif contains the location in the end {lat,lng} field.
