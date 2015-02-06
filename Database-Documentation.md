@@ -22,7 +22,8 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
 
 ##<a name="DuifState"></a>Duif state
 The duif's are in one of three states. These are:
-_Flight_
+
+_Flight_<br />
 The duif is in flight. The flight is saved in the [flight table](#flight).
 _At home_
 The duif is at the home location stored in the [duif](#duif) table.
