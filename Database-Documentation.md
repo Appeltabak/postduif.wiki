@@ -8,22 +8,22 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * `mail:varchar(50)`
  * `loc:varchar(100)` {lat,lng}
 * <a name="duif"></a>`duif`
- * `id`
- * `name` (user defined)
- * `speed` (possible dependent of level)
- * `level` (optional, see training)
- * [`state`](#DuifState) (In flight, at home, at destination)
- * `home_loc` {lat,lng}
+ * `id:int`
+ * `name:varchar(50)` (user defined)
+ * `speed:int` (m/s, possible dependent of level)
+ * `level:int` (optional, see training)
+ * [`state:enum`](#DuifState) (In flight, at home, at destination)
+ * `home_loc:varchar(100)` {lat,lng}
 * <a name="flight"></a>`flight`
- * `id`
- * `begin` {lat,lng}
- * `end` {lat,lng}
- * `duif_id` (FK)
- * `start_time`
-* link_user_duif
- * id
- * user_id (FK)
- * duif_id (FK)
+ * `id:int`
+ * `begin:varchar(100)` {lat,lng}
+ * `end:varchar(100)` {lat,lng}
+ * `duif_id:int` (FK)
+ * `start_time:int` (epoch timestamp)
+* `link_user_duif`
+ * `id:int`
+ * `user_id:int` (FK)
+ * `duif_id:int` (FK)
 
 ##<a name="DuifState"></a>Duif state
 The duif's are in one of three states. These are:
