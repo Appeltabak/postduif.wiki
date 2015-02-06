@@ -1,6 +1,6 @@
 #Overview
 Postduif runs on a sqlite database. This is an overview of the data stored in this database.
-* user 
+`* user 
  * id:int
  * username:varchar(50)
  * password:varchar(250)
@@ -24,7 +24,7 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * id
  * user_id (FK)
  * duif_id (FK)
-
+`
 
 ##<a name="DuifState"></a>Duif state
 The duif's are in one of three states. These are:
