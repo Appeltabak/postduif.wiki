@@ -20,6 +20,13 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * Duif id (FK)
  * Start time
 
+##Link tables
+This is an overview of the link tables present in the database. This is not in the overview section as it does not contain any actual data.
+
+_User > Duif_
+This is a table containing the links between the user and the duif's. In short, which user owns which Duif.
+
+
 ##<a name="DuifState"></a>Duif state
 The duif's are in one of three states. These are:
 
