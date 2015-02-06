@@ -23,7 +23,7 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
 ##Link tables
 This is an overview of the link tables present in the database. This is not in the overview section as it does not contain any actual data.
 
-_User > Duif_
+_User > Duif_<br />
 This is a table containing the links between the user and the duif's. In short, which user owns which Duif.
 
 
