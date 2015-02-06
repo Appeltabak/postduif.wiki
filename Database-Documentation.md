@@ -31,3 +31,6 @@ The duif is at the home location stored in the [duif](#duif) table.
 
 _At destination_<br />
 The duif is at the destination of its last flight. The last record in the [flight](#flight) table with a link to the corresponding duif contains the location in the end {lat,lng} field.
+
+##{lat,lng}
+{lat,lng} is a javascript object containing the latitude and longtitude.
