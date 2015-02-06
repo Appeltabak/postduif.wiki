@@ -1,6 +1,7 @@
 #Overview
 Postduif runs on a sqlite database. This is an overview of the data stored in this database.
-`* user 
+`
+* user 
  * id:int
  * username:varchar(50)
  * password:varchar(250)
