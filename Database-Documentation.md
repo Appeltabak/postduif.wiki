@@ -14,16 +14,13 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * `level:int` (optional, see training)
  * [`state:enum`](#DuifState) (In flight, at home, at destination)
  * `home_loc:varchar(100)` {lat,lng}
+ * `user_id:int` (FK)
 * <a name="flight"></a>`flight`
  * `id:int`
  * `begin:varchar(100)` {lat,lng}
  * `end:varchar(100)` {lat,lng}
  * `duif_id:int` (FK)
  * `start_time:int` (epoch timestamp)
-* `link_user_duif`
- * `id:int`
- * `user_id:int` (FK)
- * `duif_id:int` (FK)
 
 ##<a name="DuifState"></a>Duif state
 The duif's are in one of three states. These are:
