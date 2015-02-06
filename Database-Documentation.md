@@ -1,13 +1,13 @@
 #Overview
 Postduif runs on a sqlite database. This is an overview of the data stored in this database.
 * `user`
- * id:int
- * username:varchar(50)
- * password:varchar(250)
- * salt:varchar(250)
- * mail:varchar(50)
- * loc:varchar(100) {lat,lng}
-* <a name="duif"></a>duif
+ * `id:int`
+ * `username:varchar(50)`
+ * `password:varchar(250)`
+ * `salt:varchar(250)`
+ * `mail:varchar(50)`
+ * `loc:varchar(100)` {lat,lng}
+* <a name="duif"></a>`duif`
  * id
  * name (user defined)
  * speed (possible dependent of level)
