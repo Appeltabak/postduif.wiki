@@ -1,30 +1,28 @@
 #Overview
 Postduif runs on a sqlite database. This is an overview of the data stored in this database.
-* User 
+* user 
  * User id
  * Usernames
  * Passwords (hashed, so also a salt)
  * E-mail addresses
  * User {lat,lng}
-* <a name="duif"></a>Duif
+* <a name="duif"></a>duif
  * Duif id
  * Name (user defined)
  * Speed (possible dependent of level)
  * Level (optional, see training)
  * [State](#DuifState) (In flight, at home, at destination)
  * Home {lat,lng}
-* <a name="flight"></a>Flight
+* <a name="flight"></a>flight
  * Flight id
  * Begin {lat,lng}
  * End {lat,lng}
  * Duif id (FK)
  * Start time
-
-##Link tables
-This is an overview of the link tables present in the database. This is not in the overview section as it does not contain any actual data.
-
-_User > Duif_<br />
-This is a table containing the links between the user and the duif's. In short, which user owns which Duif.
+* link_user_duif
+ * id
+ * user_id (FK)
+ * duif_id (FK)
 
 
 ##<a name="DuifState"></a>Duif state
