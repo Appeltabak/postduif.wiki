@@ -1,18 +1,18 @@
 #Overview
 Postduif runs on a sqlite database. This is an overview of the data stored in this database.
-* User data
+* User 
  * User id
  * Usernames
  * Passwords (hashed, so also a salt)
  * E-mail addresses
  * User lat
  * User lng
-* Duif's
+* Duif
  * Duif id
  * Name (user defined)
  * Speed (possible dependent of level)
  * Level (optional, see training)
- * State (In flight, at home, at other user)
+ * State (In flight, at home, at [[other user|Duif state]])
 * Flight
  * Flight id
  * Begin lat
@@ -21,3 +21,5 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * End lng
  * Duif id (FK)
  * Start time
+
+##Duif state
