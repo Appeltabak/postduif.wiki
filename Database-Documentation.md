@@ -41,3 +41,10 @@ The duif is at the destination of its last flight. The last record in the [fligh
 
 ##{lat,lng}
 {lat,lng} is a javascript object containing the latitude and longtitude.
+
+##TODO
+Thing to consider for the future:
+*Duif transportation (carts)
+*Duif housing
+*Training
+*Incidents (Raptors, storms, etc.)
