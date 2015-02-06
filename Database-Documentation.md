@@ -25,7 +25,9 @@ The duif's are in one of three states. These are:
 
 _Flight_<br />
 The duif is in flight. The flight is saved in the [flight table](#flight).
-_At home_
+
+_At home_<br />
 The duif is at the home location stored in the [duif](#duif) table.
-_At destination_
+
+_At destination_<br />
 The duif is at the destination of its last flight. The last record in the [flight](#flight) table with a link to the corresponding duif contains the location in the end {lat,lng} field.
