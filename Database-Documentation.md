@@ -35,7 +35,7 @@ _At destination_<br />
 The duif is at the destination of its last flight. The last record in the [flight](#flight) table with a link to the corresponding duif contains the location in the end {lat,lng} field.
 
 ##{lat,lng}
-{lat,lng} is a javascript object containing the latitude and longtitude.
+{lat,lng} is a javascript object containing the latitude and longtitude. This object is stored as a string so must be parsed. This is done by using JSON.parse(str) in javascript.
 
 ##TODO
 Thing to consider for the future:
