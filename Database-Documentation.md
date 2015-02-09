@@ -17,10 +17,16 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * `user_id:int` (FK)
 * <a name="flight"></a>`flight`
  * `id:int`
- * `begin:varchar(100)` {lat,lng}
- * `end:varchar(100)` {lat,lng}
  * `duif_id:int` FK
  * `start_time:int` epoch timestamp
+ * `msg_id:int` FK
+* `message`
+ * `id:int`
+ * `msg:text`
+ * `receiver_id:int` FK
+ * `sender_id:int` FK
+ * `sealed:boolean` maybe just int
+ * `status:int` send(0), received(1) or read(2)
 
 ##<a name="DuifState"></a>Duif state
 The duif's are in one of three states. These are:
@@ -43,3 +49,4 @@ Thing to consider for the future:
 * Duif housing
 * Training
 * Incidents (Raptors, storms, etc.)
+* Send path. More receivers to get to the destination.
