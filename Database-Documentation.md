@@ -19,6 +19,7 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * `id:int`
  * `duif_id:int` FK
  * `start_time:int` epoch timestamp
+ * `end_time:int` epoch timestamp
  * `msg_id:int` FK
 * `message`
  * `id:int`
