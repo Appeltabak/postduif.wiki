@@ -5,8 +5,8 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * `username:varchar(50)`
  * `password:varchar(250)`
  * `salt:varchar(250)`
- * `mail:varchar(50)`
- * `loc:varchar(100)` {lat,lng}
+ * `email:varchar(50)`
+ * `location:varchar(100)` {lat,lng}
 * <a name="duif"></a>`duif`
  * `id:int`
  * `name:varchar(50)` user defined
