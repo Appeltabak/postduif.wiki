@@ -13,8 +13,8 @@ Postduif runs on a sqlite database. This is an overview of the data stored in th
  * `speed:int` m/s, possible dependent of level
  * `level:int` optional, see training
  * [`state:enum`](#DuifState) In flight, at home, at destination
- * `home_loc:varchar(100)` {lat,lng}
  * `user_id:int` (FK)
+ * `transported:text` null if duif is at home, lat;lng if duif has been transported to other user.
 * <a name="flight"></a>`flight`
  * `id:int`
  * `duif_id:int` FK
